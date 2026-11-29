@@ -3,29 +3,28 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NOVAMART - Everything You Love, One Place.</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NOVAMART – Everything You Love, One Place.</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <header class="top">
         <a class="logo" href="#">NOVA<span>MART</span></a>
-        <input id="q" type="search" placeholder="Search products,brand,categories" aria-label="Search Products"
+        <input id="q" type="search" placeholder="Search products, brands, categories" aria-label="Search products"
             list="sug">
         <datalist id="sug"></datalist>
         <nav class="acts">
             <button id="btnOrders" type="button">My Orders</button>
-            <button id="btnWish" type="button" aria-label="Cart"> 🛒<b id="cc">0</b></button>
+            <button id="btnWish" type="button" aria-label="Wishlist">♡ <b id="wc">0</b></button>
+            <button id="btnCart" type="button" aria-label="Cart">🛒 <b id="cc">0</b></button>
         </nav>
     </header>
 
     <section class="hero" id="hero">
         <div class="heroText">
-            <h1>Discover More.Shop Better.Live Smarter.</h1>
-            <p>Everything You Love,One Place.Use code
-                <strong>WELCOME10</strong>for 10% off.
-            </p>
+            <h1>Discover More. Shop Better. Live Smarter.</h1>
+            <p>Everything You Love, One Place. Use code <strong>WELCOME10</strong> for 10% off.</p>
             <a class="btn" href="#shop">Shop now</a>
         </div>
     </section>
@@ -35,27 +34,27 @@
             <select id="cat" aria-label="Category"></select>
             <select id="sort" aria-label="Sort">
                 <option value="pop">Most popular</option>
-                <option value="lo">Price : low to high</option>
-                <option value="hi">Price : high to low</option>
+                <option value="lo">Price: low to high</option>
+                <option value="hi">Price: high to low</option>
                 <option value="new">Newest</option>
             </select>
-
-            <label> Max Price $<span id=pv>2000</span>
+            <label>Max price $<span id="pv">2000</span>
                 <input id="price" type="range" min="10" max="2000" value="2000">
             </label>
-            <label><input id="stock" type="checkbox">In Stock only</label>
+            <label><input id="stock" type="checkbox"> In stock only</label>
             <span id="count" aria-live="polite"></span>
         </div>
         <div id="grid" class="grid"></div>
         <p id="msg" class="msg"></p>
-        <button id="more" class="btn" type="button">Load More</button>
+        <button id="more" class="btn" type="button">Load more</button>
     </main>
 
+    <aside id="cart" class="drawer" aria-label="Shopping cart"></aside>
+    <div id="modal" class="modal">
+        <div class="box" id="box"></div>
     </div>
-    </main>
-
-
-
+    <div id="toasts" aria-live="polite"></div>
+    <script src="script.js"></script>
 </body>
 
 </html>
